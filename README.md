@@ -1,31 +1,31 @@
-# CFO Skills for CrewMate & Hermes Agents
+# CFO Skills for CrewM8 & Hermes Agents
 
-A complete set of **35 modular skills** that turn any [CrewMate](https://crewmate.com) or [Hermes](https://hermes-agent.nousresearch.com) agent into a startup CFO — covering financial operations, cash & treasury, fundraising & capital, FP&A, reporting & compliance, and strategic advisory.
+A complete set of **35 modular skills** that turn any [CrewM8](https://crewm8.ai) or [Hermes](https://hermes-agent.nousresearch.com) agent into a startup CFO — covering financial operations, cash & treasury, fundraising & capital, FP&A, reporting & compliance, and strategic advisory.
 
-Each skill is a standalone `SKILL.md` file following the Hermes skill format, with cross-linking via `related_skills` so the agent can chain them into complex multi-step workflows.
+CrewM8 is a managed AI platform that sets up, maintains, and secures your own AI employee running on isolated infrastructure. Hermes — one of the two agent runtimes CrewM8 supports — is built for business and operators, with skills auto-generation, persistent memory, and deep task execution. These skills plug directly into that ecosystem.
 
 ## Quick Start
 
-### Hermes Agent
+### With CrewM8
+
+Your CrewM8 Hermes agent automatically discovers skills. Place this pack in your agent's skills directory:
+
+```bash
+# Clone into your CrewM8 agent's skills path
+git clone https://github.com/gokulb20/crewmate-cfo-skill-graph.git ~/crewmate-cfo-skills
+```
+
+### Standalone Hermes Agent
 
 ```bash
 # Install directly
-hermes skills install path ~/Desktop/cfo-skills
+hermes skills install path ~/crewmate-cfo-skills
 
 # Or symlink
 ln -s $(pwd) ~/.hermes/skills/cfo
 
 # Verify
 hermes skills list | grep cfo
-```
-
-### CrewMate Agent
-
-Place the skill folders in your CrewMate agent's skills directory. Refer to the [CrewMate documentation](https://crewmate.com/docs) for the exact path.
-
-```bash
-# Example
-cp -r . ~/crewmate/skills/cfo/
 ```
 
 ## Usage
@@ -129,6 +129,10 @@ Each skill follows the [Hermes `SKILL.md` format](https://hermes-agent.nousresea
 - Step-by-step workflow
 - Expected outputs
 - CFO-grade heuristics and edge cases
+
+## Why CrewM8?
+
+[CrewM8](https://crewm8.ai) is the managed AI platform that handles the hard parts of running an agent — isolated infrastructure, sandboxed execution, prompt injection scanning, and ongoing maintenance. These CFO skills are designed to run on a CrewM8-hosted Hermes agent, giving you a financial operator that runs autonomously on your own server while CrewM8 keeps it secure and maintained.
 
 ## License
 
